@@ -21,7 +21,7 @@ nbformat>=5.9
 nbclient>=0.9
 
 # Dashboard (built by teammate)
-streamlit>=1.30
+streamlit>=1.50
 
 # Testing
 pytest>=7.4
